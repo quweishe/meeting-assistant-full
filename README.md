@@ -1,2 +1,1 @@
-"# meeting-assistant-full" 
-"# meeting-assistant-full" 
+调用讯飞星火大模型的智能会议助手
