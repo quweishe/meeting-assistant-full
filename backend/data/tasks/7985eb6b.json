@@ -1,0 +1,181 @@
+{
+  "task_id": "7985eb6b",
+  "audio_filename": "1.mp3",
+  "status": "completed",
+  "progress": 100,
+  "current_step": "上传音频",
+  "steps": {
+    "初始化": {
+      "status": "running",
+      "result": null,
+      "completed_at": null
+    },
+    "音频预处理": {
+      "status": "success",
+      "result": {
+        "original_path": "data\\uploads\\20260604_152929_1.mp3",
+        "converted_path": "data\\uploads\\20260604_152929_1_16k.pcm",
+        "duration": 0,
+        "sample_rate": 16000
+      },
+      "completed_at": "2026-06-04T15:29:30.072606"
+    },
+    "语音转写": {
+      "status": "success",
+      "result": {
+        "length": 24,
+        "segments": 1,
+        "speakers": [
+          "zhang_hang"
+        ]
+      },
+      "completed_at": "2026-06-04T15:29:47.923714"
+    },
+    "声纹识别": {
+      "status": "success",
+      "result": {
+        "identified_speakers": [
+          "zhang_hang",
+          "test_proxy"
+        ],
+        "candidates": [
+          [
+            "zhang_hang",
+            1.0
+          ],
+          [
+            "test_proxy",
+            0.99
+          ]
+        ]
+      },
+      "completed_at": "2026-06-04T15:29:49.529081"
+    },
+    "文本分析": {
+      "status": "success",
+      "result": {
+        "action_count": 0,
+        "decision_count": 0,
+        "keyword_count": 6
+      },
+      "completed_at": "2026-06-04T15:29:50.433494"
+    },
+    "多维度摘要": {
+      "status": "success",
+      "result": {
+        "executive_len": 68,
+        "executor_len": 100,
+        "recorder_len": 144
+      },
+      "completed_at": "2026-06-04T15:30:47.856433"
+    },
+    "议题偏离检测": {
+      "status": "success",
+      "result": {
+        "deviation_count": 0,
+        "deviations": []
+      },
+      "completed_at": "2026-06-04T15:30:47.860022"
+    },
+    "知识图谱构建": {
+      "status": "success",
+      "result": {
+        "nodes": 1,
+        "relations": 0
+      },
+      "completed_at": "2026-06-04T15:30:47.864026"
+    },
+    "效率评分": {
+      "status": "success",
+      "result": {
+        "decision_rate": 0.0,
+        "task_clear_rate": 30,
+        "speaker_diversity": 40,
+        "content_density": 0.0,
+        "overall": 17.0,
+        "suggestions": [
+          "决策效率偏低，建议提前明确会议目标，聚焦关键议题",
+          "任务明确度不足，建议为每个待办指定明确的负责人",
+          "本次会议未形成明确决策，建议会前准备更充分的方案",
+          "未生成待办任务，建议会后明确下一步行动"
+        ],
+        "level": "待改进"
+      },
+      "completed_at": "2026-06-04T15:30:47.866917"
+    },
+    "安全审计": {
+      "status": "success",
+      "result": {
+        "is_compliant": true,
+        "risk_level": "low",
+        "violations": [],
+        "suggestion": "未发现敏感内容，会议内容合规"
+      },
+      "completed_at": "2026-06-04T15:30:47.870450"
+    },
+    "AI问答准备": {
+      "status": "success",
+      "result": {
+        "context_length": 24
+      },
+      "completed_at": "2026-06-04T15:30:47.872544"
+    }
+  },
+  "created_at": "2026-06-04T15:29:29.869794",
+  "updated_at": "2026-06-04T15:30:47.876454",
+  "result": {
+    "transcript": "zhang_hang：今天天气不错，下午3点开会",
+    "action_items": [],
+    "decisions": [],
+    "keywords": [
+      "zhang",
+      "hang",
+      "今天天气",
+      "不错",
+      "下午",
+      "开会"
+    ],
+    "multi_dimension_summary": {
+      "executive": "## 核心决策  \n无  \n\n## 风险预警  \n无  \n\n## 关键成果  \n无  \n\n## 下一步行动  \n确保下午3点会议准时召开",
+      "executor": "## 待办任务清单\n| 任务 | 负责人 | 优先级 | 截止时间 |\n|------|--------|--------|----------|\n| 参加会议 | 待定 | 高 | 今天下午3点 |",
+      "recorder": "## 会议基本信息\n- 时间：下午3点\n- 参会人员：zhang_hang\n\n## 讨论要点\n1. **zhang_hang**：指出今日天气状况良好，并明确会议时间为当日下午3点。\n\n## 形成的决议\n- 确定于当日（当天）下午3点召开会议。\n\n## 待办事项\n- 无具体待办任务提及。"
+    },
+    "knowledge_graph": {
+      "nodes": [
+        {
+          "id": "person_hang",
+          "type": "person",
+          "name": "hang",
+          "properties": {}
+        }
+      ],
+      "relations": [],
+      "stats": {
+        "total_nodes": 1,
+        "total_relations": 0
+      }
+    },
+    "efficiency_score": {
+      "decision_rate": 0.0,
+      "task_clear_rate": 30,
+      "speaker_diversity": 40,
+      "content_density": 0.0,
+      "overall": 17.0,
+      "suggestions": [
+        "决策效率偏低，建议提前明确会议目标，聚焦关键议题",
+        "任务明确度不足，建议为每个待办指定明确的负责人",
+        "本次会议未形成明确决策，建议会前准备更充分的方案",
+        "未生成待办任务，建议会后明确下一步行动"
+      ],
+      "level": "待改进"
+    },
+    "deviation_report": "[OK] No agenda deviation detected in meeting discussion",
+    "audit_result": {
+      "is_compliant": true,
+      "risk_level": "low",
+      "violations": [],
+      "suggestion": "未发现敏感内容，会议内容合规"
+    }
+  },
+  "error": null
+}

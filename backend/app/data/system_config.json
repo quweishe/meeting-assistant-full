@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "key": "general",
+    "value": {
+      "app_name": "智会助手",
+      "app_version": "1.0.0",
+      "company_name": "智能会议科技",
+      "default_language": "zh-CN"
+    },
+    "description": "通用配置",
+    "category": "general",
+    "created_at": "2026-06-04T09:24:33.860955+00:00",
+    "updated_at": "2026-06-04T09:24:33.860955+00:00"
+  },
+  {
+    "id": 2,
+    "key": "security",
+    "value": {
+      "session_timeout": 3600,
+      "max_login_attempts": 5,
+      "password_expire_days": 90,
+      "require_2fa": false
+    },
+    "description": "安全配置",
+    "category": "security",
+    "created_at": "2026-06-04T09:24:33.860955+00:00",
+    "updated_at": "2026-06-04T09:24:33.860955+00:00"
+  },
+  {
+    "id": 3,
+    "key": "notification",
+    "value": {
+      "email_enabled": true,
+      "sms_enabled": false,
+      "push_enabled": true,
+      "meeting_reminder": true,
+      "task_reminder": true
+    },
+    "description": "通知配置",
+    "category": "notification",
+    "created_at": "2026-06-04T09:24:33.860955+00:00",
+    "updated_at": "2026-06-04T09:24:33.860955+00:00"
+  },
+  {
+    "id": 4,
+    "key": "meeting",
+    "value": {
+      "max_duration": 480,
+      "max_attendees": 100,
+      "auto_remind_minutes": 15,
+      "default_room": null
+    },
+    "description": "会议配置",
+    "category": "meeting",
+    "created_at": "2026-06-04T09:24:33.860955+00:00",
+    "updated_at": "2026-06-04T09:24:33.860955+00:00"
+  }
+]

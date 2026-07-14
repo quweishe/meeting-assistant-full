@@ -1,0 +1,211 @@
+{
+  "task_id": "a36d4ce3",
+  "audio_filename": "2.mp3",
+  "status": "completed",
+  "progress": 100,
+  "current_step": "上传音频",
+  "steps": {
+    "初始化": {
+      "status": "running",
+      "result": null,
+      "completed_at": null
+    },
+    "音频预处理": {
+      "status": "success",
+      "result": {
+        "original_path": "data\\uploads\\20260603_124446_2.mp3",
+        "converted_path": "data\\uploads\\20260603_124446_2_16k.pcm",
+        "duration": 0,
+        "sample_rate": 16000
+      },
+      "completed_at": "2026-06-03T12:44:46.742341"
+    },
+    "语音转写": {
+      "status": "success",
+      "result": {
+        "length": 321,
+        "segments": 2,
+        "speakers": [
+          "zhang_hang",
+          "发言人1"
+        ]
+      },
+      "completed_at": "2026-06-03T12:46:35.876720"
+    },
+    "声纹识别": {
+      "status": "success",
+      "result": {
+        "identified_speakers": [
+          "zhang_hang"
+        ],
+        "candidates": [
+          [
+            "zhang_hang",
+            0.65
+          ]
+        ]
+      },
+      "completed_at": "2026-06-03T12:46:38.209089"
+    },
+    "文本分析": {
+      "status": "success",
+      "result": {
+        "action_count": 0,
+        "decision_count": 1,
+        "keyword_count": 10
+      },
+      "completed_at": "2026-06-03T12:46:38.213143"
+    },
+    "多维度摘要": {
+      "status": "success",
+      "result": {
+        "executive_len": 283,
+        "executor_len": 204,
+        "recorder_len": 711
+      },
+      "completed_at": "2026-06-03T12:47:48.404489"
+    },
+    "议题偏离检测": {
+      "status": "success",
+      "result": {
+        "deviation_count": 0,
+        "deviations": []
+      },
+      "completed_at": "2026-06-03T12:47:48.406191"
+    },
+    "知识图谱构建": {
+      "status": "success",
+      "result": {
+        "nodes": 6,
+        "relations": 0
+      },
+      "completed_at": "2026-06-03T12:47:48.410175"
+    },
+    "效率评分": {
+      "status": "success",
+      "result": {
+        "decision_rate": 30.0,
+        "task_clear_rate": 50,
+        "speaker_diversity": 100.0,
+        "content_density": 0.4,
+        "overall": 45.6,
+        "suggestions": [
+          "[SUGGEST] Decision efficiency is low, suggest clarifying meeting goals in advance",
+          "[SUGGEST] No action items generated, clarify next steps after the meeting"
+        ],
+        "level": "一般"
+      },
+      "completed_at": "2026-06-03T12:47:48.412769"
+    },
+    "安全审计": {
+      "status": "success",
+      "result": {
+        "is_compliant": true,
+        "risk_level": "low",
+        "violations": [],
+        "suggestion": "未发现敏感内容，会议内容合规"
+      },
+      "completed_at": "2026-06-03T12:47:48.414345"
+    },
+    "AI问答准备": {
+      "status": "success",
+      "result": {
+        "context_length": 321
+      },
+      "completed_at": "2026-06-03T12:47:48.416435"
+    }
+  },
+  "created_at": "2026-06-03T12:44:46.505953",
+  "updated_at": "2026-06-03T12:47:48.419015",
+  "result": {
+    "transcript": "发言人1：好了好了，人都到齐了，咱们开始吧。\nzhang_hang：距离下周五的开幕式只剩下9天了，今天是冲刺会，我们不听废话，只看进度和困难。可可你那边流程单捋完了吗？捋完了，但是有个大问题后面细说。行，那咱们按照议程走，先文艺部开场舞进度，开场舞那边出了点状况，什么状况？原定的领舞大二的李小萌上周打篮球把脚崴了，校医说至少得歇两周，肯定上不了了。那可是开场舞的位现在换人了，动作能跟得上吗？我跟舞蹈队商量了有两个备选方案，让替补的刘畅爽。那只练过串厂，大动作还不太熟，需要加练，不换人，直接改走位，把塞位改成3.05，分散难度，时间呢。哪个方案这块？时间上方案其实更快，三人带大家练，今晚就能改出来，方案一的话流程压力太大了，和上腿一抖",
+    "action_items": [],
+    "decisions": [
+      "距离下周五的开幕式只剩下9天了，今天是冲刺会，我们不听废话，只看进度和困难。可可你那边流程单捋完了吗？捋完了，但是有个大问题后面细说。行，那咱们按照议程走，先文艺部开场舞进度，开场舞那边出了点状况，什么状况？原定的领舞大二的李小萌上周打篮球把脚崴了，校医说至少得歇两周，肯定上不了了。那可是开场舞的位现在换人了，动作能跟得上吗？我跟舞蹈队商量了有两个备选方案，让替补的刘畅爽。那只练过串厂，大动作还不太熟，需要加练，不换人，直接改走位，把塞位改成3.05，分散难度，时间呢。哪个方案这块？时间上方案其实更快，三人带大家练，今晚就能改出来，方案一的话流程压力太大了，和上腿一抖"
+    ],
+    "keywords": [
+      "方案",
+      "开场",
+      "咱们",
+      "进度",
+      "那边",
+      "流程",
+      "状况",
+      "换人",
+      "动作",
+      "时间"
+    ],
+    "multi_dimension_summary": {
+      "executive": "## 核心决策  \n1. 确定开场舞改用方案二，调整走位为3.05米分散难度  \n2. 安排三人团队连夜修改编舞动作  \n\n## 风险预警  \n1. 替补演员刘畅爽对大动作不熟练，需加强训练  \n2. 时间紧迫，若排练不足可能影响最终呈现效果  \n3. 流程单存在未说明的潜在问题（待排查）  \n\n## 关键成果  \n1. 完成开幕式整体流程单梳理（含问题标记）  \n2. 明确开场舞替代解决方案框架  \n\n## 下一步行动  \n1. 舞蹈队今日内完成新走位编排及示范视频录制  \n2. 指定专人监督刘畅爽加练至达标  \n3. 可可团队同步核查流程单标注问题的可行性",
+      "executor": "## 待办任务清单\n| 任务 | 负责人 | 优先级 | 截止时间 |\n|------|--------|--------|----------|\n| 修改开场舞走位方案（改为3.05阵型） | 文艺部 | 高 | 今晚 |\n| 安排三人小组带领舞蹈队加练 | 文艺部 | 高 | 今晚 |\n| 确认流程单遗留问题 | 待定 | 中 | 待定 |\n| 协调校医室跟进李小萌伤情 | 待定 | 低 | 待定 |",
+      "recorder": "## 会议基本信息\n- 时间：[当前时间]（注：原文未提供具体日期）\n- 参会人员：zhang_hang、可可（流程负责人）、文艺部相关人员（含舞蹈队成员）\n\n## 讨论要点\n1. **会议开场**（发言人1）\n   - 宣布进入冲刺阶段，强调聚焦进度与困难\n2. **整体进度通报**（zhang_hang）\n   - 距离下周五开幕式仅剩9天\n   - 要求汇报核心进展与问题\n3. **流程单进展**（可可）\n   - 已完成流程单梳理\n   - 存在重大问题需专项讨论\n4. **开场舞突发状况**（文艺部代表）\n   - 原领舞李小萌因脚踝受伤退出（需休养两周）\n   - 提出两种解决方案：\n     * 方案一：启用替补刘畅爽（需加练大动作）\n     * 方案二：修改队形为3.05米分散站位降低难度\n5. **方案可行性分析**（全体讨论）\n   - 方案一时间紧迫性：\"今晚改动作+三人带练\"可能引发流程风险\n   - 方案二执行优势：分散站位可快速实施且稳定性更高\n\n## 形成的决议\n1. 确定采用方案二（修改走位方案），放弃替换领舞方案\n2. 通过\"3.05米分散站位\"降低整体动作难度\n3. 保持原有节目时长不变，避免压缩其他环节时间\n\n## 待办事项\n| 任务 | 责任人 | 截止时间 |\n|------|--------|----------|\n| 重新编排开场舞走位设计 | 舞蹈队 | 当日完成 |\n| 协调三人指导团队开展集训 | 文艺部 | 当晚启动 |\n| 更新全流程时间表备案 | 可可 | 会后2小时内 |\n| 伤病演员慰问及后备人选储备 | 人力资源组 | 次日中午前 |"
+    },
+    "knowledge_graph": {
+      "nodes": [
+        {
+          "id": "person_发言人1",
+          "type": "person",
+          "name": "发言人1",
+          "properties": {}
+        },
+        {
+          "id": "person_hang",
+          "type": "person",
+          "name": "hang",
+          "properties": {}
+        },
+        {
+          "id": "project_蹈队商量了有两个备选",
+          "type": "project",
+          "name": "蹈队商量了有两个备选",
+          "properties": {}
+        },
+        {
+          "id": "project_哪个",
+          "type": "project",
+          "name": "哪个",
+          "properties": {}
+        },
+        {
+          "id": "project_时间上",
+          "type": "project",
+          "name": "时间上",
+          "properties": {}
+        },
+        {
+          "id": "decision_距离下周五的开幕式只剩下9天了，今天是冲",
+          "type": "decision",
+          "name": "距离下周五的开幕式只剩下9天了，今天是冲",
+          "properties": {
+            "content": "距离下周五的开幕式只剩下9天了，今天是冲刺会，我们不听废话，只看进度和困难。可可你那边流程单捋完了吗？捋完了，但是有个大问题后面细说。行，那咱们按照议程走，先文艺部开场舞进度，开场舞那边出了点状况，什么状况？原定的领舞大二的李小萌上周打篮球把脚崴了，校医说至少得歇两周，肯定上不了了。那可是开场舞的位现在换人了，动作能跟得上吗？我跟舞蹈队商量了有两个备选方案，让替补的刘畅爽。那只练过串厂，大动作还不太熟，需要加练，不换人，直接改走位，把塞位改成3.05，分散难度，时间呢。哪个方案这块？时间上方案其实更快，三人带大家练，今晚就能改出来，方案一的话流程压力太大了，和上腿一抖"
+          }
+        }
+      ],
+      "relations": [],
+      "stats": {
+        "total_nodes": 6,
+        "total_relations": 0
+      }
+    },
+    "efficiency_score": {
+      "decision_rate": 30.0,
+      "task_clear_rate": 50,
+      "speaker_diversity": 100.0,
+      "content_density": 0.4,
+      "overall": 45.6,
+      "suggestions": [
+        "[SUGGEST] Decision efficiency is low, suggest clarifying meeting goals in advance",
+        "[SUGGEST] No action items generated, clarify next steps after the meeting"
+      ],
+      "level": "一般"
+    },
+    "deviation_report": "[OK] No agenda deviation detected in meeting discussion",
+    "audit_result": {
+      "is_compliant": true,
+      "risk_level": "low",
+      "violations": [],
+      "suggestion": "未发现敏感内容，会议内容合规"
+    }
+  },
+  "error": null
+}

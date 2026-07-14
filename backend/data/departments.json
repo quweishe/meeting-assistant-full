@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "管理部",
+    "description": "公司管理层",
+    "parent_id": null,
+    "created_at": "2026-06-04T18:44:31.038593",
+    "updated_at": "2026-06-04T18:44:31.038614"
+  },
+  {
+    "id": 2,
+    "name": "技术部",
+    "description": "技术研发团队",
+    "parent_id": null,
+    "created_at": "2026-06-04T18:44:31.038616",
+    "updated_at": "2026-06-04T18:44:31.038617"
+  },
+  {
+    "id": 3,
+    "name": "产品部",
+    "description": "产品设计与管理",
+    "parent_id": null,
+    "created_at": "2026-06-04T18:44:31.038618",
+    "updated_at": "2026-06-04T18:44:31.038619"
+  },
+  {
+    "id": 4,
+    "name": "市场部",
+    "description": "市场营销与推广",
+    "parent_id": null,
+    "created_at": "2026-06-04T18:44:31.038620",
+    "updated_at": "2026-06-04T18:44:31.038620"
+  },
+  {
+    "id": 5,
+    "name": "AI研发组",
+    "description": "人工智能研发",
+    "parent_id": 2,
+    "created_at": "2026-06-04T18:44:31.038621",
+    "updated_at": "2026-06-04T18:44:31.038622"
+  },
+  {
+    "id": 6,
+    "name": "前端开发组",
+    "description": "前端技术开发",
+    "parent_id": 2,
+    "created_at": "2026-06-04T18:44:31.038623",
+    "updated_at": "2026-06-04T18:44:31.038624"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "task_id": "baa454e8",
+  "audio_filename": "1.mp3",
+  "status": "completed",
+  "progress": 100,
+  "current_step": "上传音频",
+  "steps": {
+    "音频上传": {
+      "status": "completed",
+      "result": null,
+      "completed_at": null
+    },
+    "语音转写": {
+      "status": "completed",
+      "result": null,
+      "completed_at": null
+    },
+    "文本分析": {
+      "status": "completed",
+      "result": null,
+      "completed_at": null
+    },
+    "多维度摘要": {
+      "status": "completed",
+      "result": null,
+      "completed_at": null
+    },
+    "效率评分": {
+      "status": "completed",
+      "result": null,
+      "completed_at": null
+    }
+  },
+  "created_at": "2026-06-04T15:30:47.879048",
+  "updated_at": "2026-06-04T15:31:59.120633",
+  "result": {
+    "title": "",
+    "date": "2026-06-04 15:31",
+    "duration": 4.3,
+    "attendees": [
+      "zhang_hang"
+    ],
+    "summary": "zhang_hang：今天天气不错，下午3点开会",
+    "transcript": "zhang_hang：今天天气不错，下午3点开会",
+    "keywords": [
+      "zhang",
+      "hang",
+      "今天天气",
+      "不错",
+      "下午",
+      "开会"
+    ],
+    "sentiment": {
+      "positive": 0.3,
+      "neutral": 0.5,
+      "negative": 0.2
+    },
+    "key_points": [
+      {
+        "topic": "zhang_hang的发言",
+        "content": "今天天气不错，下午3点开会",
+        "speaker": "zhang_hang"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "multi_dimension_summary": {
+      "executive": "## 核心决策\n确定于今日下午3点召开会议\n\n## 风险预警\n无\n\n## 关键成果\n无\n\n## 下一步行动\n1. 通知相关人员按时参会",
+      "executor": "## 待办任务清单\n| 任务 | 负责人 | 优先级 | 截止时间 |\n|------|--------|--------|----------|\n| 召开会议 | 待定 | 高 | 今天下午3点 |",
+      "recorder": "## 会议基本信息\n- 时间：[当前时间]\n- 参会人员：zhang_hang\n\n## 讨论要点\n（按发言顺序列出关键讨论内容，每条标注发言人）\n1. zhang_hang：通报今日天气状况，并明确会议召开时间为下午3点\n\n## 形成的决议\n（列出所有达成的共识和决定）\n1. 确认于当日下午3点召开会议\n\n## 待办事项\n（列出所有需要跟进的任务）\n无"
+    },
+    "deviation_report": "",
+    "deviation_records": [],
+    "knowledge_graph": {
+      "nodes": [],
+      "relations": [],
+      "stats": {
+        "total_nodes": 0,
+        "total_relations": 0
+      }
+    },
+    "efficiency_score": {
+      "decision_rate": 0.0,
+      "task_clear_rate": 30,
+      "speaker_diversity": 40,
+      "content_density": 14.0,
+      "overall": 19.1,
+      "suggestions": [
+        "决策效率偏低，建议提前明确会议目标，聚焦关键议题",
+        "任务明确度不足，建议为每个待办指定明确的负责人",
+        "本次会议未形成明确决策，建议会前准备更充分的方案",
+        "未生成待办任务，建议会后明确下一步行动"
+      ],
+      "level": "待改进"
+    }
+  },
+  "error": null
+}

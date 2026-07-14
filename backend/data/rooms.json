@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "会议室A",
+    "capacity": 10,
+    "location": "1楼A区",
+    "facilities": [
+      "投影仪",
+      "白板",
+      "视频会议"
+    ],
+    "status": "available",
+    "created_at": "2026-06-04T18:45:20.033580",
+    "updated_at": "2026-06-04T18:45:20.033585"
+  },
+  {
+    "id": 2,
+    "name": "会议室B",
+    "capacity": 20,
+    "location": "1楼B区",
+    "facilities": [
+      "投影仪",
+      "白板",
+      "视频会议",
+      "电话会议"
+    ],
+    "status": "available",
+    "created_at": "2026-06-04T18:45:20.033586",
+    "updated_at": "2026-06-04T18:45:20.033587"
+  },
+  {
+    "id": 3,
+    "name": "小型会议室",
+    "capacity": 4,
+    "location": "2楼A区",
+    "facilities": [
+      "电视",
+      "白板"
+    ],
+    "status": "available",
+    "created_at": "2026-06-04T18:45:20.033588",
+    "updated_at": "2026-06-04T18:45:20.033589"
+  }
+]
